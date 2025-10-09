@@ -84,13 +84,7 @@ The goal is to ensure all functional modules of the application work as expected
 
 ---
 
-## ✅ 9. Approval
-| Name | Role | Approval |
-|-------|------|-----------|
-| Jaspreet Kaur | QA Engineer | ✅ Approved |
 
----
-
-## 🏁 10. Conclusion
+## 🏁 9. Conclusion
 Testing will ensure that all user-facing functionalities in the OpenCart web app perform as expected.  
 The QA process follows a *systematic, traceable, and standards-based approach* to deliver a reliable and user-friendly product.
